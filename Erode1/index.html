@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Erode District | Government of Tamil Nadu</title>
+  <style>
+       * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Top header */
+.top-header {
+  background: #eee;
+ padding: 10px;
+  display: flex;
+  justify-content: start;
+  font-size: 14px;
+  
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+}
+
+.logo-section img {
+  height: 80px;
+  margin-right: 15px;
+}
+
+.district-name h1 {
+  font-size: 20px;
+  color: #333;
+}
+
+.district-name h2 {
+  font-size: 22px;
+  color: black;
+}
+
+.digital-india img {
+  height: 100px;
+}
+
+/* Navigation */
+nav {
+  background: #905d2d;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  padding: 12px 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li:hover {
+  background: #b37f41;
+}
+
+/* Banner */
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.banner-caption {
+  position: absolute;
+  bottom: 0;
+  background: rgba(139, 94, 52, 0.8);
+  color: white;
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  font-size: 18px;
+}
+/*about section*/
+.container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px;
+}
+
+/* Left Section */
+.left-section {
+  width: 28%;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.left-section h2 {
+  color: #a30000;
+  padding-bottom: 8px;
+}
+
+.left-section p {
+  text-align: justify;
+  line-height: 1.6;
+  font-size: 14px;
+  color: #333;
+}
+
+.read-more {
+  color: #0066cc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Middle Section */
+.middle-section {
+  width: 39%;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.middle-section h3 {
+  color: #a01f1f;
+  margin-bottom: 10px;
+}
+
+.middle-section ul {
+   padding: 30px;
+}
+
+.middle-section li {
+ 
+  padding: 8px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.view-more {
+  background: #9e9423;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Right Section */
+.right-section {
+  width: 28%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.collector-card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.collector-card img {
+  border-radius: 3px;
+  width: 150px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.collector-card h4 {
+  margin: 10px 0 5px 0;
+}
+
+.collector-card p {
+  color: gray;
+  margin: 0 0 10px 0;
+}
+
+.collector-buttons button {
+  background: #f5f5f5;
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.letter-section h4 {
+  background: white;
+  color: rgb(15, 15, 15);
+  padding: 8px;
+  border-radius: 3px 3px 0 0;
+  margin:2px;
+ text-align: center;
+}
+   
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1px;
+    margin-top: 35px;
+}
+
+.panel {
+    background: white;
+    border-radius: 7px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    padding: 25px 22px;
+    width: 28%;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 21px;
+    color: #222;
+    margin-bottom: 21px;
+}
+
+.district-admin-units .admin-unit {
+    display: flex;
+    align-items: flex-start;
+    padding: 9px 0;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    gap: 1px;
+}
+
+
+.district-glance {
+    min-width: 250px;
+    max-width: 250px;
+}
+.glance-content div {
+    margin-bottom: 4px;
+}
+
+
+
+.departments ol li {
+     margin:15px;
+    padding: 6px 10px;
+    font-size: 15px;
+    border-bottom: 1px solid #f1f1f1;
+     list-style-type:decimal-leading-zero;
+
+}
+
+.more-btn {
+    margin-top: 10px;
+    padding: 4px 20px;
+    font-size: 15px;
+    border-style: none;
+    background: #c19e58;
+    color: #fff;
+    border-radius: 3px;
+    cursor: pointer;
+    
+}
+
+/* Main container layout */
+.container {
+  display: flex;
+ justify-content: space-around;
+  background: #fff;
+  padding: 20px;
+  
+}
+
+/* Individual section boxes */
+.box {
+  background-color:whitesmoke;
+  width: 250px;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+
+h2 {
+  font-size: 18px;
+  color: #222;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+
+  margin: 5px 0;
+  padding: 3px;
+  border-radius: 5px;
+}
+
+/* Map iframe */
+iframe {
+  width: 100%;
+  height: 200px;
+  border: none;
+  border-radius: 8px;
+}
+
+
+/* --- Gallery & Links Section --- */
+.gallery-links {
+  display: flex;
+  background: #0c1240;
+  color: white;
+  padding: 20px;
+  justify-content:space-around;
+}
+
+/* Gallery box */
+.gallery-box {
+  background: #fff;
+  color: #000;
+  border-radius: 8px;
+  width: 40%;
+  padding: 10px;
+
+}
+
+
+.tabs {
+  display: flex;
+ gap:20px;
+  margin: 10px;
+
+ 
+}
+
+.photo-container {
+  background: #eaeaea;
+  padding: 10px;
+  border-radius: 0 0 8px 8px;
+  position: relative;
+ 
+}
+
+.photos {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 10px;
+}
+
+.photos img {
+  width: 32%;
+  border-radius: 6px;
+}
+
+.view-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #f47c20;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Important Links box */
+.links-box {
+  width: 45%;
+  min-width: 280px;
+  display: flex;
+  margin: 30px;
+}
+
+
+.links-box h2 {
+  color: #fff;
+  margin-bottom: 10px;
+  
+}
+
+
+.links-box li {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* --- Logo Section --- */
+.logo-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  background: #fff;
+  padding: 10px 0;
+  gap: 20px;
+}
+
+.logo-row img {
+  height: 50px;
+  object-fit: contain;
+}
+
+/* --- Footer Section --- */
+footer {
+  background: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+.footer-top {
+  margin-bottom: 10px;
+}
+
+.footer-top a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-top a:hover {
+  color: #00b7ff;
+}
+
+footer a {
+  color: #00b7ff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+.final-img{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+    margin: 20px;
+   
+}
+
+            
+
+ </style>
+ 
+</head>
+<body>
+
+  <!-- Top Header -->
+  <div class="top-header">
+    <span>தமிழ்நாடு அரசு</span>
+    <span>Government of Tamil Nadu</span>
+    <div class="right-header">
+     
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header>
+    <div class="logo-section">
+      <img src="logo.png" alt="Tamil Nadu Logo">
+      <div class="district-name">
+        <h1>ஈரோடு மாவட்டம்</h1>
+        <h2>ERODE DISTRICT</h2>
+      </div>
+    </div>
+    <div class="digital-india">
+      <img src="sidelogo.png" alt="Digital India Logo">
+    </div>
+  </header>
+
+  <!-- Navigation Menu -->
+  <nav>
+    <ul>
+      <li><a href="#">HOME</a></li>
+      <li><a href="#">ABOUT DISTRICT</a></li>
+      <li><a href="#">DEPARTMENTS</a></li>
+      <li><a href="#">DIRECTORY</a></li>
+      <li><a href="#">DOCUMENTS</a></li>
+    </ul>
+  </nav>
+
+  <!-- Banner -->
+  <section class="banner">
+    <img src="rivers.jpg" alt="Dhimbam Forest">
+    <div class="banner-caption">BHAVANISAGAR DAM</div>
+  </section>
+   <div class="container">
+
+    <!-- Left Section -->
+    <div class="left-section">
+      <h2>ABOUT DISTRICT</h2>
+      <p>
+        Erode District was a part of Coimbatore has its history intervened with that of Coimbatore
+        and because of its close linkage with the erstwhile Coimbatore district. It is very difficult
+        to separately deal with the history of Erode region.
+      </p>
+      <p>
+        Together with the area comprised in the Coimbatore district, it formed part of the ancient
+        Kongu region. It is found that in the early days, this area was occupied by tribes, most
+        prominent among them being the “Kosars” reportedly having their headquarters at “Kosamputhur”
+        which is believed to have in due course become Coimbatore.
+      </p>
+      <a href="#" class="read-more">Read More</a>
+    </div>
+
+    <!-- Middle Section -->
+    <div class="middle-section">
+      <h3>PRESS RELEASES</h3>
+      <ul>
+        <li>Collector Inaugurated New Poombuhar Sales Centre - 16.10.2025</li>
+        <li>Minority Welfare Review Meeting - 16.10.2025</li>
+        <li>Waste Management Training Presided by Collector - 16.10.2025</li>
+        <li>Collector Inspection at Chitode Aavin - 15.10.2025</li>
+        <li>Collector Participated in Perundurai Medical College Programme - 15.10.2025</li>
+      </ul>
+      <button class="view-more">View More</button>
+
+    
+    </div>
+
+    <!-- Right Section -->
+    <div class="right-section">
+      <div class="collector-card">
+        <img src="picture1.jpg" alt="Collector Photo">
+        <h4>Thiru S. KANDASAMY</h4>
+        <p>I.A.S</p>
+        <div class="collector-buttons">
+          <button>PROFILE</button>
+            <button>TOUR PROGRAMME</button>
+
+        </div>
+      </div>
+
+      <div class="letter-section">
+        <h4>Letter from Collector</h4>
+        <img src="pictures2.jpeg">
+      
+        </div>
+      </div>
+    </div>
+
+  </div>
+ <!--third slide-->
+   
+<div class="container">
+    <div class="panel district-admin-units">
+        <h2>District Admin Units</h2>
+        <div class="admin-unit revenue">
+           
+            <div>
+                <b>Revenue</b><br>
+                Division: 2<br>
+                Taluks: 10<br>
+                Villages: 375
+            </div>
+        </div>
+        <div class="admin-unit rural-development">
+         
+            <div>
+                <b>Rural Development</b><br>
+                Blocks: 14<br>
+                Panchayats: 125
+            </div>
+        </div>
+        <div class="admin-unit local-bodies">
+        
+            <div>
+                <b>Local Bodies</b><br>
+                Municipality: 4<br>
+                Town Panchayat: 42
+            </div>
+        </div>
+        <div class="admin-unit constituencies">
+   
+            <div>
+                <b>Constituencies</b><br>
+                Parliament: 1<br>
+                Assembly: 8
+            </div>
+        </div>
+    </div>
+    <div class="panel district-glance">
+        <h2>District At a Glance</h2>
+        <div class="glance-content">
+            <div><b>District:</b> Erode</div>
+            <div><b>Headquarters:</b> Erode</div>
+            <div><b>State:</b> Tamilnadu</div>
+            <div><b>Area:</b></div>
+            <div>Total: 5722 Sq.kms</div>
+            <div>Rural: 5013.50 Sq.kms</div>
+            <div>Urban: 698.45 Sq.kms</div>
+            <div><b>Population:</b></div>
+            <div>Total: 22,51,744</div>
+            <div>Male: 11,38,928</div>
+            <div>Female: 11,12,816</div>
+        </div>
+    </div>
+    <div class="panel departments">
+        <h2>Departments</h2>
+        <ol>
+         <li> Adi Dravidar and Tribal Welfare</li>
+            <li> Horticulture</li>
+           <li> BC MBC DNC and Minorities Welfare</li>
+            <li >Co-operation Food and Consumer Protection</li>
+            <li> School Education</li>
+            <li>District Industries Centre</li>
+            <li>District Rural Development Agency</li>
+            <li> Forest</li>
+            <li>Election</li>
+            <li> Survey and Land Records</li>
+            <li> Revenue and Disaster Management</li>
+        </ol>
+             <button class="more-btn">More...</button>
+    </div>
+</div>
+
+<!--fourth page-->
+
+  <div class="container">
+    <div class="box">
+      <iframe src="https://www.google.com/maps?q=Erode,+Tamil+Nadu&output=embed"></iframe>
+    </div>
+
+    <div class="box">
+      <h2>Citizen Corner</h2>
+      <ul>
+        <li>Online Services - Land</li>
+        <li>GOs of Public Interest</li>
+        <li>Right To Information Act</li>
+        <li>Online GPF</li>
+        <li>Citizen Charter</li>
+        <li>Chief Minister Helpline</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h2>Quick Links</h2>
+      <ul>
+        <li>Who's Who</li>
+        <li>e-Governance</li>
+        <li>Contact Directory</li>
+        <li>Elected Representatives</li>
+        <li>Agri Weather Forecast</li>
+        <li>Covid-Care</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h2>Tourism</h2>
+      <ul>
+        <li>How to Reach</li>
+        <li>Places of Interest</li>
+        <li>Tourist Places</li>
+        <li>Tourist Info</li>
+      </ul>
+    </div>
+  </div>
+  <!--fifth section-->
+
+  <section class="gallery-links">
+       <div class="gallery-box">
+     <div class="tabs">
+        <h3 > PHOTO GALLERY</h3>
+        <h3> VIDEO GALLERY</h3>
+      </div>
+      <div class="photo-container">
+        <h3>Photo Gallery</h3>
+        <div class="photos">
+       
+          <img src="image/pp1.jpg" alt="Photo 1">
+          <img src="image/pp2.jpg" alt="Photo 2">
+          <img src="image/pp3.jpg" alt="Photo 3">
+        </div>
+        <button class="view-btn">View All</button>
+      </div>
+    </div>
+       </div>
+
+      <div class="links-box">
+      
+      <ul>
+        <li><b><h2>Important Links</h2></b></li>
+        <li>Government of Tamil Nadu</li>
+        <li>District Portals of Tamil Nadu</li>
+        <li>Tamil Nadu Tourism</li>
+        <li>Erode Municipal Corporation</li>
+        <li>DigiLocker</li>
+        <li>Election Commission of India</li>
+        <li>State Election Commission</li>
+        <li>Village Panchayat Profile details</li>
+          </ul>
+
+        <ul>
+        <li>Registration Department, Tamil Nadu</li>
+        <li>Public Distribution System (PDS)</li>
+        <li>State Transport Authority, Tamil Nadu</li>
+        <li>National Portal of India</li>
+        <li>Chief Electoral Officer, Tamil Nadu</li>
+        <li>State Information Commission</li>
+        <li>Madras High Court</li>
+        <li>Azadi Ka Amrit Mahotsav</li>
+          </ul>
+        
+       
+    
+    </div>
+  </section>
+
+  <!-- Logo Section -->
+  <section class="logo-row">
+    <img src="image/p1.png" alt="not found">
+    <img src="image/p2.png" alt="not found">
+    <img src="image/p3.png" alt="not found">
+    <img src="image/p4.png" alt="not found">
+    <img src="image/p5.png" alt="not found">
+    <img src="image/p6.png" alt="not found">
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-top">
+      <a href="#">Website Policies</a><br>
+      <a href="#">Help</a><br>
+      <a href="#">Contact Us</a><br>
+      <a href="#">Feedback</a>
+    </div>
+    <p>
+      Content Owned by District Administration <br>
+      © Erode District, Developed And Hosted By 
+      <a href="#">National Informatics Centre</a>, 
+      <a href="#">Ministry Of Electronics & Information Technology</a>, Government Of India
+    </p>
+    <p><strong>Last Updated:</strong> Oct 20, 2025</p>
+    <hr>
+     <section class="final-img">
+      <img src="image/f1.png" alt="not found">
+      <img src="image/f2.png" alt="not found">
+      <img src="image/f3.png" alt="not found">
+
+  </section>
+
+  </footer>
+ 
+
+
+</body>
+</html>
